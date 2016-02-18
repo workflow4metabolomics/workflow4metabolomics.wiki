@@ -25,4 +25,5 @@
 * Pierrick Roger-Mele - 
 * Etienne Thévenot - 
 * Marie Tremblay-Franco - 
+* Camille Vacquié - 
 
