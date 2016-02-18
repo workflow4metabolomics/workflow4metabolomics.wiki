@@ -8,10 +8,21 @@
 * 
 
 ## Members and labs of the Workflow4metabolomics Core Team
-
+* Cécile Canlet - 
 * Christophe Caron - 
-* Christophe Duperier - 
-* 
+* Alexis Delabrière - 
+* Christophe Duperier - INRA-UNH / MetaboHUB (France) - administration system
 * Franck Giacomoni - INRA-UNH / MetaboHUB (France) - bioinformatician, Perl dev and coordination
-* 
+* Sophie Goulitquer - 
+* Yann Guitton - 
+* Daniel Jacob - 
+* Marion Landi - INRA-UNH / MetaboHUB (France) - bioinformatician, Perl and R dev
+* Gildas Le Corguillé - 
+* Marie Lefebvre - 
+* Jean-François Martin - 
+* Misharl Monsoor - 
+* Mélanie Pétéra - INRA-UNH / MetaboHUB (France) - statistician, R dev
+* Pierrick Roger-Mele - 
+* Etienne Thévenot - 
+* Marie Tremblay-Franco - 
 
