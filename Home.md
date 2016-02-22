@@ -1,6 +1,6 @@
 # Welcome to the workflow4metabolomics.org core-team wiki!
 
-## Objective of the Workflow4metabolomics GitHUB repository
+## Workflow4metabolomics repository objectives
 
 * Publishing Workflow4metabolomics.org-Best-Tools for metabolomics community 
 * Gathering and sharing tool-codes between Workflow4metabolomics.org-contributors
